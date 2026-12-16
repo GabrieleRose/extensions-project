@@ -1,14 +1,19 @@
+
+import Switch from "react-switch";
+
 function Toggle({ isActive, onToggle }) {
   return (
-    <button
-      type="button"
-      className={`toggle ${isActive ? "active" : "inactive"}`}
-      onClick={onToggle}
-      aria-label="toggle extension status"
-      aria-pressed={isActive}
-    >
-      <span className="toggle-circle"></span>
-    </button>
+    <Switch
+      checked={isActive}
+      onChange={onToggle}
+      onColor="#c7231a"
+      offColor="#555555"
+      checkedIcon={false}
+      uncheckedIcon={false}
+      height={22}
+      width={40}
+      handleDiameter={16}
+    />
   );
 }
 
